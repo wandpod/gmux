@@ -1,5 +1,5 @@
 {
-  "version": "0.1.183",
+  "version": "0.1.184",
   "releaseTargets": [
     "linux/amd64",
     "linux/arm64",
@@ -9,12 +9,12 @@
     "windows/arm64"
   ],
   "hashes": {
-    "gmux-agent-binaries.tar.gz": "sha256-e/YEli+cPlH3OqI467ztYvSKSET0+WN64VHs1Kpu654=",
-    "gmux-darwin-arm64.tar.gz": "sha256-UbAxHirtuDiuFaSEgMR8rsBUwNmZu1nKx5B/qCWJrqk=",
-    "gmux-linux-amd64.tar.gz": "sha256-Xoe3KB18CQHl6XkoLPPBBtLqvsTBbNScN6VZ7xVW8bc=",
-    "gmux-linux-arm.tar.gz": "sha256-rCFP9y9pzjMzNm+efDp21AOYXi01QGbZyBJ+kw+jLS4=",
-    "gmux-linux-arm64.tar.gz": "sha256-8weja32Q31uBZAObIbwSLgnsbFcUQUcmh3qOPtrKHuE=",
-    "gmux-windows-amd64.tar.gz": "sha256-AdImCAjnLr9PC/WC5AoFZoXevs+LgTG4P5LZxJJ0MmI=",
-    "gmux-windows-arm64.tar.gz": "sha256-lN4grUcqXBQEi4soJo86fouyvqzKvlAtlBRicA74uV4="
+    "gmux-agent-binaries.tar.gz": "sha256-R0p3g1TmeS8BmkhIy4DjTA3SXpHY0Ly8cESgcVgurBE=",
+    "gmux-darwin-arm64.tar.gz": "sha256-+mdnN8BT+2znceSA8dXOm81W8+7NSNPA/FDmA7lhv3w=",
+    "gmux-linux-amd64.tar.gz": "sha256-sItVC8PjgJ6TmQuwJIuBJ2H3hpK5W1i9JboaG7aVBmU=",
+    "gmux-linux-arm.tar.gz": "sha256-Lb9X5M+Q+7XNH4hl8j3z59+Kc+d2TrE0ni3tpBImJOc=",
+    "gmux-linux-arm64.tar.gz": "sha256-FCIC4Grm/zHNP/nAQGnzDZCOXGYjCh89nSgKePTWnys=",
+    "gmux-windows-amd64.tar.gz": "sha256-GuZhwGvzbvdUOgtmg6OpKBE6V1xakaGNnbc8OhTzYzE=",
+    "gmux-windows-arm64.tar.gz": "sha256-sTUWvU57k0rCyeZLL2ALuzLSNiwuSir+1ANHbVgzEPI="
   }
 }
